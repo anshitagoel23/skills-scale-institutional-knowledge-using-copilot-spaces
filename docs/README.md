@@ -1,8 +1,12 @@
 # OctoAcme Project Management Docs
 
-OctoAcme manages cross-functional work through a customer-focused, iterative lifecycle. Teams validate and authorize initiatives, align stakeholders and measurable outcomes, and decide when work is ready to move into planning. Planning turns approved initiatives into prioritized, shippable increments with clear scope, owners, milestones, dependencies, resources, acceptance criteria, and a Definition of Done.
+## Overview
 
-During execution, teams track work on a project board, coordinate through regular standups and delivery syncs, keep risks and blockers visible, and validate quality with unit and integration tests, end-to-end smoke tests, reviews, security checks, and CI. Releases require all acceptance criteria to be met, passing checks, release notes, smoke testing, rollback or mitigation planning, and clear stakeholder communication. After delivery or an incident, teams verify outcomes, share status, run retrospectives, and turn prioritized lessons into owned, time-bound improvements.
+OctoAcme manages cross-functional work through a customer-focused, iterative lifecycle. Teams validate and authorize initiatives, align stakeholders and measurable outcomes, then decide whether work is ready to move into planning.
+
+Planning turns approved initiatives into prioritized, shippable increments with clear scope, owners, milestones, resources, dependencies, acceptance criteria, and a Definition of Done. During execution, teams track work on a project board, coordinate through regular standups and delivery syncs, keep risks and blockers visible, and validate quality with unit and integration tests, end-to-end smoke tests, reviews, security checks, and CI.
+
+Releases require all acceptance criteria to be met, passing checks, release notes, smoke testing, rollback or mitigation planning, and clear stakeholder communication. After delivery or an incident, teams verify outcomes, share status, run retrospectives, and turn prioritized lessons into owned, time-bound improvements. Developers, Product Managers, Project Managers, QA/testing roles, and stakeholders share clear responsibilities throughout the lifecycle.
 
 ## Process documents
 
